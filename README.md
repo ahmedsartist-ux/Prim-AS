@@ -12,7 +12,7 @@
 |---|---|
 | ماك M1 / M2 / M3 / M4 (Apple Silicon) | [**Prim-AS-mac-AppleSilicon.zip**](https://github.com/ahmedsartist-ux/Prim-AS/releases/latest/download/Prim-AS-mac-AppleSilicon.zip) |
 | ماك Intel | [**Prim-AS-mac-Intel.zip**](https://github.com/ahmedsartist-ux/Prim-AS/releases/latest/download/Prim-AS-mac-Intel.zip) |
-| ويندوز 10 / 11 (64-bit) | [**Prim-AS-windows.zip**](https://github.com/ahmedsartist-ux/Prim-AS/releases/latest/download/Prim-AS-windows.zip) |
+| ويندوز 10 / 11 — 64 بت | [**Prim-AS-windows.zip**](https://github.com/ahmedsartist-ux/Prim-AS/releases/latest/download/Prim-AS-windows.zip) |
 
 تعرف نوع جهازك من قايمة التفاحة ← About This Mac: لو مكتوب Chip: Apple M… يبقى Apple Silicon، ولو Processor: Intel يبقى Intel.
 
